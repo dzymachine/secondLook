@@ -1,0 +1,20 @@
+{
+  "id": "second-look",
+  "title": "Second Look",
+  "version": "0.2.0",
+  "claims": {
+    "knowledge": true,
+    "agents": false
+  },
+  "domain": "chess",
+  "knowledgeGoal": "Choose a candidate move and compare its concrete consequences to a coached line in opening, tactical, strategic and endgame positions.",
+  "platforms": [
+    "desktop"
+  ],
+  "i18n": {
+    "locales": [
+      "en"
+    ],
+    "default": "en"
+  }
+}
